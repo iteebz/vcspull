@@ -37,9 +37,9 @@ Coalescing also unoptimised the file to 360K.
 GIF frames are intra-coded; re-encoding to H.264 yielded no usable motion
 vectors, so the motion-based detector had nothing to work from.
 
-## D · ImageMagick union-trim (full crop) — ✅ 395×193 · 72K
+## D · ImageMagick union-trim (full crop) — ✅ 375×173 · 72K
 
-`-coalesce` → clone/flatten → `-fuzz 4% -trim` → viewport crop → give 20px
+`-coalesce` → clone/flatten → `-fuzz 4% -trim` → viewport crop → give 10px
 of the terminal's **own** background on all sides → `-layers Optimize`. The
 padding colour is sampled from the gif (`#282A36`, Dracula — *not*
 Catppuccin), so it's seamless: the corner pixel is bit-identical to the
@@ -65,7 +65,7 @@ full terminal width so it still reads as a terminal.
 | A | ffmpeg cropdetect (black) | 1174×202 | ~0% | ❌ bg above threshold |
 | B | ImageMagick TrimBounds | 1175×202, 360K | 0% | ❌ + bloat |
 | C | ffmpeg cropdetect mvedges | — | — | ❌ no motion vectors |
-| D | ImageMagick union-trim | 395×193 | ~68% | ✅ recommended |
+| D | ImageMagick union-trim | 375×173 | ~69% | ✅ recommended |
 | E | vertical-only ffmpeg crop | 1175×181 | ~10% (vertical) | ✅ keeps terminal look |
 
 The only reliable spatial cropper for a terminal GIF is the **ImageMagick
