@@ -13,67 +13,67 @@ its command's output — wide demos stay wide, short ones get tight.
 
 ## sync
 
-```{image} _static/demos/gallery/vcspull-sync.gif
+```{image} _static/demos/asciinema/vcspull-sync.gif
 :alt: vcspull sync demo, union-trim cropped
 ```
 
 ## add
 
-```{image} _static/demos/gallery/vcspull-add.gif
+```{image} _static/demos/asciinema/vcspull-add.gif
 :alt: vcspull add demo, union-trim cropped
 ```
 
 ## discover
 
-```{image} _static/demos/gallery/vcspull-discover.gif
+```{image} _static/demos/asciinema/vcspull-discover.gif
 :alt: vcspull discover demo, union-trim cropped
 ```
 
 ## import
 
-```{image} _static/demos/gallery/vcspull-import.gif
+```{image} _static/demos/asciinema/vcspull-import.gif
 :alt: vcspull import demo, union-trim cropped
 ```
 
 ## list
 
-```{image} _static/demos/gallery/vcspull-list.gif
+```{image} _static/demos/asciinema/vcspull-list.gif
 :alt: vcspull list demo, union-trim cropped
 ```
 
 ## list --tree
 
-```{image} _static/demos/gallery/vcspull-list-tree.gif
+```{image} _static/demos/asciinema/vcspull-list-tree.gif
 :alt: vcspull list --tree demo, union-trim cropped
 ```
 
 ## search
 
-```{image} _static/demos/gallery/vcspull-search.gif
+```{image} _static/demos/asciinema/vcspull-search.gif
 :alt: vcspull search demo, union-trim cropped
 ```
 
 ## status
 
-```{image} _static/demos/gallery/vcspull-status.gif
+```{image} _static/demos/asciinema/vcspull-status.gif
 :alt: vcspull status demo, union-trim cropped
 ```
 
 ## fmt
 
-```{image} _static/demos/gallery/vcspull-fmt.gif
+```{image} _static/demos/asciinema/vcspull-fmt.gif
 :alt: vcspull fmt demo, union-trim cropped
 ```
 
 ## migrate
 
-```{image} _static/demos/gallery/vcspull-migrate.gif
+```{image} _static/demos/asciinema/vcspull-migrate.gif
 :alt: vcspull migrate demo, union-trim cropped
 ```
 
 ## worktree
 
-```{image} _static/demos/gallery/vcspull-worktree.gif
+```{image} _static/demos/asciinema/vcspull-worktree.gif
 :alt: vcspull worktree demo, union-trim cropped
 ```
 
